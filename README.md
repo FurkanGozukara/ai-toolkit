@@ -1,3 +1,75 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Ostris AI Toolkit: LoRA Training for Image and Video Models
+
+**The AI Toolkit by Ostris trains LoRAs for image and video diffusion models on consumer GPUs. SECourses offers 1-click installers for Windows and cloud.**
+
+<a href="https://www.patreon.com/posts/140089077"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Ostris AI-Toolkit 1-Click Installers: LoRA Training on Windows &amp; Cloud"></a>
+<a href="https://furkangozukara.com/apps/ostris-ai-toolkit-1-click-installers-lora-training-on-windows-cloud/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=ezD6QO14kRc"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This copy is made for SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Ostris AI-Toolkit 1-Click Installers: LoRA Training on Windows & Cloud](https://www.patreon.com/posts/140089077)**
+>
+> Not a member, or have a question about the SECourses files? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [ostris/ai-toolkit](https://github.com/ostris/ai-toolkit)
+
+AI Toolkit is the training suite by Ostris for diffusion models, with a web interface and a command line. It trains image and video models on consumer graphics cards.
+
+The SECourses installer downloads AI Toolkit from the original repository and adds Torch, xFormers, Flash Attention and Sage Attention as ready-built packages. It also patches the toolkit so you can train on your own single-file base model. This repository is a copy from February 2026.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=ezD6QO14kRc"><img src="https://img.youtube.com/vi/ezD6QO14kRc/maxresdefault.jpg" width="100%" alt="How to Train a Z-Image Turbo LoRA on an 8GB GPU With Ostris AI Toolkit (Step by Step)"></a><br><a href="https://www.youtube.com/watch?v=ezD6QO14kRc"><b>How to Train a Z-Image Turbo LoRA on an 8GB GPU With Ostris AI Toolkit (Step by Step)</b></a><br><a href="https://furkangozukara.com/videos/train-an-ai-on-your-own-photos-with-an-8gb-gpu-z-image-turbo-lora/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Ostris AI-Toolkit 1-Click Installers: LoRA Training on Windows & Cloud](https://furkangozukara.com/apps/ostris-ai-toolkit-1-click-installers-lora-training-on-windows-cloud/): Ostris AI-Toolkit installs automatically on Windows, RunPod, SimplePod and Massed Compute and is now patched to train on custom single-file base models.
+- [Z-Image Turbo Tutorial: LoRA Training, ControlNet Union & Presets](https://furkangozukara.com/apps/z-image-turbo-tutorial-lora-training-controlnet-union-presets/): Z-Image Turbo step by step: generate with ready SwarmUI presets, add Fun ControlNet Union and train LoRAs with Ostris AI Toolkit on GPUs from 6 GB.
+- [How to Train a LoRA on a Low VRAM GPU (6 GB and 8 GB)](https://furkangozukara.com/guides/train-lora-on-low-vram-gpu/): Train LoRA on low VRAM GPU cards with 6 GB or 8 GB. See which models and trainers fit, how block swap and FP8 cut VRAM, and how to free VRAM before you start.
+- [Image Captioning for LoRA Training: Qwen3-VL vs JoyCaption](https://furkangozukara.com/guides/image-captioning-for-lora-training/): When a trigger word beat captions in our trainings, a CPU-tested free batch captioner, Qwen3-VL vs JoyCaption captions side by side, and Ideogram 4 JSON.
+- [LoRA and Fine-Tuning Training: Kohya, Musubi Tuner, OneTrainer, AI Toolkit](https://furkangozukara.com/topics/lora-training/): Train your own LoRAs and full checkpoints (FLUX, Qwen Image, Wan, SDXL, SD 1.5): 1-click trainer installers, the best configs, full tutorials and our training research.
+- [LoRA Training & AI Model Fine Tuning 2027: Train Your Own AI](https://furkangozukara.com/courses/lora-training-and-ai-model-fine-tuning-2027-train-your-own-ai/): Fine-tune FLUX, Qwen Image, Wan 2.2, SDXL, Z-Image, LTX, Krea 2: LoRA & DoRA for AI image generation and video.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Musubi Tuner App: 1-Click LoRA & Fine-Tune Training With 435 Presets](https://www.patreon.com/posts/137551634)**: SECourses Musubi Tuner trains LoRAs and full fine-tunes of Qwen Image, Wan 2.2, FLUX 2, Z Image and LTX 2.3 on Windows or cloud GPUs with 435 ready presets. ([guide](https://furkangozukara.com/apps/musubi-tuner-app-1-click-lora-fine-tune-training-with-435-presets/))
+- **[Ultimate Image Captioner Pro: Qwen3 VL & JoyCaption JSON Captioning](https://www.patreon.com/posts/162527725)**: Ultimate Image Captioner Pro writes JSON and text captions with Qwen3 VL 8B Instruct and Joy Caption models for Ideogram 4 JSON prompting and training. ([guide](https://furkangozukara.com/apps/ultimate-image-captioner-pro-qwen3-vl-joycaption-json-captioning/))
+- **[Ultimate Image Processing App: 1-Click Batch Cropping, SAM 3.1 Masking](https://www.patreon.com/posts/120352012)**: Ultimate Image Processing Premium turns raw photo folders into training-ready datasets with nine tools, from SAM 3.1 cropping to duplicate removal. ([guide](https://furkangozukara.com/apps/ultimate-image-processing-app-1-click-batch-cropping-sam-3-1-masking/))
+
+## ❓ Questions and answers
+
+**How do I install Ostris AI Toolkit on Windows?**
+
+Use the 1-click installer from the [AI Toolkit post on Patreon](https://www.patreon.com/posts/140089077). Windows also needs Node.js 22.
+
+**Can AI Toolkit train a LoRA on an 8 GB GPU?**
+
+Yes for Z-Image Turbo: the video tutorial above shows the settings for an 8 GB card.
+
+**Can I run AI Toolkit in the cloud?**
+
+Yes. The same post has automatic installers for RunPod, SimplePod and Massed Compute.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # AI Toolkit by Ostris
 
 AI Toolkit is an all in one training suite for diffusion models. I try to support all the latest models on consumer grade hardware. Image and video models. It can be run as a GUI or CLI. It is designed to be easy to use but still have every feature imaginable.
